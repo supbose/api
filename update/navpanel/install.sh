@@ -1,8 +1,6 @@
 #!/usr/bin/env bash
-# 打包时注入：源码包默认地址（仍可用 NAVPANEL_ARCHIVE_URL 或 --archive 覆盖）
-export NAVPANEL_ARCHIVE_URL="${NAVPANEL_ARCHIVE_URL:-https://qsw.us.ci/update/navpanel/navpanel.tar.gz}"
 # 打包时注入：源码包 SHA256（默认校验；--sha256 覆盖，--no-sha256 显式跳过）
-export NAVPANEL_ARCHIVE_SHA256="${NAVPANEL_ARCHIVE_SHA256:-5853b29860a12951b7cac42fae0cd61b010ca054e11c354c5ecf1b823d053911}"
+export NAVPANEL_ARCHIVE_SHA256="${NAVPANEL_ARCHIVE_SHA256:-cba9bc07d3820d08e6b53f8c77d696d59cdd5abf4816e0a62991e2b6ac4c2552}"
 # NavPanel 一键安装 / 升级脚本（HTML 版生产部署）
 #
 # 两种用法：

@@ -1,6 +1,6 @@
-version: 3.1.9-beta.1
-built: 2026-12-04 19:43:03 中国标准时间
+version: 3.1.13
+built: 2026-12-04 21:40:43 中国标准时间
 archive: navpanel.tar.gz
-sha256: 5853b29860a12951b7cac42fae0cd61b010ca054e11c354c5ecf1b823d053911
+sha256: cba9bc07d3820d08e6b53f8c77d696d59cdd5abf4816e0a62991e2b6ac4c2552
 install: install.sh
-install_sha256: 34b2b9f018fb304a73cb36819c17ee3894718935f58700b4561db302d97fea6e
+install_sha256: 13c82e60b46d54cdac24fee131adf6a5db11115ad9ea14161991483aa093cfea
